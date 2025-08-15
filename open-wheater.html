@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima</title>
+    <link rel="stylesheet" href="openWeather.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Gruppo&family=Lancelot&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Gruppo&family=Lancelot&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Gruppo&family=Lancelot&family=Matangi:wght@300..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+          
+</head>
+
+<body>
+
+  
+    <div class="flex">
+        <div class="texts">
+            <h1>Sky Wheater</h1>
+            <h2>A Sky Wheater apresenta informações climáticas em tempo real de forma simples e acessível.
+                Temperatura atual, condições do tempo, obtidos via integração com
+                a API da OpenWeather.</h2>
+
+            <div class="input-line">
+                <input id="city-input" type="text" placeholder="Digite o nome da sua cidade">
+                <button id="search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+
+            </div> <!-- input-line -->
+        </div>
+        <div id="box-weather" class="hidden">
+            <h4>
+                <i class="fa-solid fa-location-dot"></i>
+                <span id="city"></span>
+                
+            </h4>
+
+            <img src="" alt="" id="country-flag">
+
+            <hr>
+
+            <div class="flex-column">
+                <div id="weather-data">
+
+                    <div class="box-temperature">
+                        <p id="temperature"><span></span>&deg;C</p>
+                        <div id="description-container">
+
+                            <p id="description"></p>
+                            <img src="" alt="" class="icon-img" id="wheater-icon">
+                        </div> <!--description-container-->
+                    </div> <!--box-temperature-->
+
+                    <div id="details-container">
+                        <div class="box-humidity-wind">
+                            <p id="humidity">
+                                <i class="fa-solid fa-droplet"></i>
+                                <span></span>
+                            </p>
+                        </div> <!--box-humidity-wind-->
+                        <div class="box-humidity-wind">
+                            <p id="wind">
+                                <i class="fa-solid fa-wind"></i>
+                                <span></span>
+                            </p>
+                        </div> <!--box-humidity-wind-->
+                    </div>
+
+
+                </div> <!-- Wheater-data-->
+            </div> <!--Display flex-column-->
+
+        </div> <!--box-wheater-->
+    </div> <!--Flex-->
+    <script src="open-weather.js"></script>
+</body>
+
+</html>
